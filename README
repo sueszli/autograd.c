@@ -24,8 +24,7 @@ usage:
 
 see also:
 
-- discussion on hackernews: https://news.ycombinator.com/item?id=46285424
-- counterpart in lean: https://github.com/sueszli/autograd.lean
-- original microgpt implementation: https://karpathy.github.io/2026/02/12/microgpt/
-- tigerstyle: https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md
-- zig's FixedBufferAllocator: https://ziglang.org/documentation/master/std/#std.heap.FixedBufferAllocator
+- hackernews: https://news.ycombinator.com/item?id=46285424
+- https://karpathy.github.io/2026/02/12/microgpt/
+- https://github.com/tigerbeetle/tigerbeetle/blob/main/docs/TIGER_STYLE.md
+- https://ziglang.org/documentation/master/std/#std.heap.FixedBufferAllocator
